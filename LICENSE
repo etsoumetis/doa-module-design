@@ -1,0 +1,31 @@
+ALL RIGHTS RESERVED — VIEW-ONLY & EVALUATION LICENSE
+
+Copyright (c) 2026 EchoVector Hardware Project. All rights reserved.
+
+This repository and all of its contents — including but not limited to KiCad
+schematics, PCB layouts, custom footprints, 3D models, STEP assemblies, bills
+of materials (BOM), scripts, documentation, and renders ("the Work") — are
+proprietary and confidential intellectual property of the author.
+
+PERMITTED USE (VIEW-ONLY EVALUATION):
+You are granted a limited, non-exclusive, revocable permission to view and
+inspect the Work solely through GitHub's web interface or by cloning locally
+for the purpose of personal review, technical assessment, academic evaluation,
+or recruitment/portfolio review.
+
+PROHIBITED USE:
+Without prior express written permission from the copyright holder, you may NOT:
+  1. Copy, reproduce, or republish any part of the Work.
+  2. Manufacture, fabricate, assemble, or procure PCBs or hardware derived
+     from the Work, in whole or in part.
+  3. Modify, adapt, reverse-engineer for redistribution, or create derivative
+     works based on the Work.
+  4. Distribute, sublicense, sell, or use the Work for any commercial or
+     non-commercial deployment.
+
+NO WARRANTY:
+THE WORK IS PROVIDED "AS IS" FOR INSPECTION PURPOSES ONLY, WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED.
+
+For licensing inquiries or permission requests, please contact the repository
+owner via GitHub.

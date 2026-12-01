@@ -1,0 +1,56 @@
+﻿# --- Root Whitelist (Public Portfolio Showcase) ---
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/2nd_atmp/
+
+# --- Excluded from Public Repository ---
+1st_atmp/
+simulator/
+**/gerbers/
+**/*_Gerbers_*.zip
+**/*_CPL_*.csv
+**/animation/
+**/docs/
+**/build_blender_animation.py
+**/generate_docs_pdf.py
+**/generate_manual_bw_pdf.py
+
+# --- KiCad Backups, Locks & Intermediate Autorouter Files ---
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.kicad_prl
+*.bak
+*.bck
+*.lck
+~*.lck
+fp-info-cache
+*.dsn
+*.ses
+*_netlist.xml
+*.rules
+*.log
+
+# --- Media, Blender & Large Binaries ---
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.blend
+*.blend1
+*.glb
+
+# --- Python / OS / IDE ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+2nd_atmp/LICENSE.txt

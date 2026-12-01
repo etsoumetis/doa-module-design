@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "EchoVector_Footprints")(type "KiCad")(uri "${KIPRJMOD}/libs/EchoVector_Footprints.pretty")(options "")(descr "EchoVector Custom Footprints with 3D Models"))
+)
